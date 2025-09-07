@@ -1,0 +1,10 @@
+name: ibm-z-rag-showcase
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - pyarrow=19.0.0=py311h7934f7d_2
+  - python=3.11.13=h1a3bd86_0
+variables:
+  CFLAGS: -fpermissive
